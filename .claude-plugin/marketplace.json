@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "site-check",
+  "version": "0.1.0",
+  "description": "Site Check MCP — 15 tools for DNS, TLS, SEO, Lighthouse, security, and Pantheon migration checks.",
+  "owner": {
+    "name": "Pantheon Professional Services",
+    "email": "ps@pantheon.io"
+  },
+  "plugins": [
+    {
+      "name": "site-check",
+      "description": "MCP server wrapping the public Site Check API (api.site-check.ps-pantheon.com) as Claude tools.",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

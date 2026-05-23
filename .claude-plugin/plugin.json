@@ -1,0 +1,16 @@
+{
+  "name": "site-check",
+  "version": "0.1.0",
+  "description": "Site Check MCP server — 15 tools for DNS, TLS, SEO, Lighthouse, security, and Pantheon migration checks, backed by the public api.site-check.ps-pantheon.com API.",
+  "author": {
+    "name": "Pantheon Professional Services",
+    "email": "ps@pantheon.io"
+  },
+  "homepage": "https://github.com/pantheon-systems-ps/site-check-mcp",
+  "mcpServers": {
+    "site-check": {
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/start.sh"]
+    }
+  }
+}
